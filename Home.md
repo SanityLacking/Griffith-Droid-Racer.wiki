@@ -5,4 +5,5 @@ Welcome to the Griffith-Droid-Racer wiki!
 # Trello Page
 Project management will be done through Trello. The team board is located at [Cailens All Stars](https://trello.com/cailensallstars). For access, click [HERE](https://trello.com/invite/cailensallstars/851f3bf4f4ccbcc2db45514cdeee68df) to add yourself to the board. 
 # Slack Page
+Access the Slack page [HERE](https://griffithdroidracing.slack.com/signup). All Griffithuni.edu.au email addresses will be automatically accepted (or should). If you would like to join using a personal email, let Cailen or Ryoma know and we can authorise your email address. 
 
