@@ -1,7 +1,7 @@
 Welcome to the Griffith-Droid-Racer wiki!
 
 # Facebook Group Details
-
+[Griffith Droid Racer FaceBook Group](https://www.facebook.com/groups/1728450113837744/) is a private group managed by Ryan. If you need access, please ask one of the members.
 # Trello Page
 Project management will be done through Trello. The team board is located at [Cailens All Stars](https://trello.com/cailensallstars). For access, click [HERE](https://trello.com/invite/cailensallstars/851f3bf4f4ccbcc2db45514cdeee68df) to add yourself to the board. 
 # Slack Page
