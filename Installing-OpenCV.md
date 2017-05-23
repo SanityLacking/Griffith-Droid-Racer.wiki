@@ -1,7 +1,7 @@
 # Download and Unpack OpenCV
 1. Download OpenCV for Windows
 2. Unpack self-extracting archive with admin rights
-3. Move the _opencv _folder to your desired location
+3. Move the _opencv_folder to your desired location
 4. Set the OpenCV environment variable and add it to the systems path
 
 # Setting the OpenCV environment variable
