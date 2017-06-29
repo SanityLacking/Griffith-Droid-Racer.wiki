@@ -13,5 +13,5 @@
 * Arduino will then control the motors etc.
 
 # RealVNC
-username: pi
+username: pi  
 password: raspberry
